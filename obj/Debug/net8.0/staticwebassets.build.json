@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "fz9jkAAFqlECW6wW+2hmeuWoBwGcaHUXDSOWKuqzmMw=",
+  "Source": "PharmacyApp",
+  "BasePath": "_content/PharmacyApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PharmacyApp\\wwwroot",
+      "Source": "PharmacyApp",
+      "ContentRoot": "D:\\PharmacyApp\\PharmacyApp\\wwwroot\\",
+      "BasePath": "_content/PharmacyApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\PharmacyApp\\PharmacyApp\\wwwroot\\index.html",
+      "SourceId": "PharmacyApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PharmacyApp\\PharmacyApp\\wwwroot\\",
+      "BasePath": "_content/PharmacyApp",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}

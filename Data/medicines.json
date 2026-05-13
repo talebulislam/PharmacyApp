@@ -1,0 +1,56 @@
+[
+  {
+    "Id": "e6a82906-2492-4e4c-bb95-b2a335b90464",
+    "FullName": "Paracetamol 500mg",
+    "Notes": "Common pain reliever and fever reducer",
+    "ExpiryDate": "2026-06-01T19:14:44.5684852Z",
+    "Quantity": 250,
+    "Price": 5.99,
+    "Brand": "Calpol"
+  },
+  {
+    "Id": "1be5d8ab-4d91-4bdc-857c-96d0851d0811",
+    "FullName": "Amoxicillin 250mg",
+    "Notes": "Broad-spectrum antibiotic",
+    "ExpiryDate": "2026-11-08T19:14:44.5695928Z",
+    "Quantity": 7,
+    "Price": 12.49,
+    "Brand": "Amoxil"
+  },
+  {
+    "Id": "004d09d0-a78f-461b-8609-530726b4aa8d",
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Anti-inflammatory, pain relief",
+    "ExpiryDate": "2027-05-12T19:14:44.5696426Z",
+    "Quantity": 120,
+    "Price": 7.25,
+    "Brand": "Brufen"
+  },
+  {
+    "Id": "71ad510a-b8d9-4069-8c98-3f96f21e73ba",
+    "FullName": "Cetirizine 10mg",
+    "Notes": "Antihistamine for allergies",
+    "ExpiryDate": "2026-05-27T19:14:44.5696452Z",
+    "Quantity": 5,
+    "Price": 8.99,
+    "Brand": "Zyrtec"
+  },
+  {
+    "Id": "7b829282-1de5-4a4d-b202-2fe5c5e2c351",
+    "FullName": "Metformin 500mg",
+    "Notes": "For type 2 diabetes management",
+    "ExpiryDate": "2027-02-06T19:14:44.5696457Z",
+    "Quantity": 300,
+    "Price": 9.75,
+    "Brand": "Glucophage"
+  },
+  {
+    "Id": "8307c317-ca03-4f8e-b60b-3590e188c583",
+    "FullName": "Omeprazole 20mg",
+    "Notes": "Proton pump inhibitor for acid reflux",
+    "ExpiryDate": "2026-08-10T19:14:44.5696492Z",
+    "Quantity": 3,
+    "Price": 14.50,
+    "Brand": "Prilosec"
+  }
+]

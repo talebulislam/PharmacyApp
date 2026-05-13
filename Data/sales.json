@@ -1,0 +1,12 @@
+[
+  {
+    "Id": "88aadbe5-3dec-44c3-ae49-4b717c067913",
+    "MedicineId": "1be5d8ab-4d91-4bdc-857c-96d0851d0811",
+    "MedicineName": "Amoxicillin 250mg",
+    "QuantitySold": 1,
+    "PricePerUnit": 12.49,
+    "TotalAmount": 12.49,
+    "SaleDate": "2026-05-12T19:17:02.5476832Z",
+    "Notes": ""
+  }
+]
